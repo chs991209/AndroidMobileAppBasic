@@ -39,7 +39,7 @@ class MainActivity : AppCompatActivity() {
         btObj1.setOnClickListener(object : View.OnClickListener {
             override fun onClick(p0: View?) {
                 ivObj.setVisibility(View.VISIBLE);
-                ivObj.setImageResource(R.drawable.anwer1)
+                ivObj.setImageResource(R.drawable.answer1)
                 Toast.makeText(getApplicationContext(), "틀렸습니다", Toast.LENGTH_SHORT).show()
             }
         })
@@ -47,7 +47,7 @@ class MainActivity : AppCompatActivity() {
         btObj2.setOnClickListener(object : View.OnClickListener {
             override fun onClick(p0: View?) {
                 ivObj.setVisibility(View.VISIBLE);
-                ivObj.setImageResource(R.drawable.anwer2)
+                ivObj.setImageResource(R.drawable.answer2)
                 Toast.makeText(getApplicationContext(), "맞았습니다", Toast.LENGTH_SHORT).show()
             }
 
@@ -55,13 +55,13 @@ class MainActivity : AppCompatActivity() {
 
         btObj3.setOnClickListener {
             ivObj.setVisibility(View.VISIBLE);
-            ivObj.setImageResource(R.drawable.anwer3)
+            ivObj.setImageResource(R.drawable.answer3)
             Toast.makeText(getApplicationContext(), "틀렸습니다", Toast.LENGTH_SHORT).show()
         }
 
         btObj4.setOnClickListener {
             ivObj.setVisibility(View.VISIBLE);
-            ivObj.setImageResource(R.drawable.anwer4)
+            ivObj.setImageResource(R.drawable.answer4)
             Toast.makeText(getApplicationContext(), "틀렸습니다", Toast.LENGTH_SHORT).show()
         }
     }
